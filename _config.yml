@@ -1,12 +1,50 @@
-title: Amstrad CPC Asm Notes
+title: CPC Asm Notes
 description: My personal notes on Amstrad CPC assembly programming
 theme: just-the-docs
+
+# Color scheme supports "light" (default) and "dark"
+color_scheme: light
 
 url: https://alpgarcia.github.io/cpc-asm-notes/
 
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  GitHub Repository: https://github.com/alpgarcia/cpc-asm-notes
+
+# Makes Aux links open in a new tab. Default is false
+aux_links_new_tab: true
 
 sass:
   quiet_deps: true # https://github.com/just-the-docs/just-the-docs/issues/1541
   silence_deprecations: ['import'] # https://github.com/just-the-docs/just-the-docs/issues/1607
+
+back_to_top: true
+back_to_top_text: "Back to top"
+
+callouts:
+  highlight:
+    color: yellow
+  note:
+    title: Nota
+    color: blue
+  important:
+    title: Importante
+    color: green
+  warning:
+    title: Advertencia
+    color: red
+  todo:
+    title: TODO
+    color: blue # value overriden via _sass/custom/custom.scss
+
+
+# Footer content appears at the bottom of every page's main content
+footer_content: 'Copyright &copy <a href="https://github.com/alpgarcia/">alpgarcia</a>; 2026. <br>Distributed by an <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.'
+
+
+# Footer "Edit this page on GitHub" link text
+gh_edit_link: true # show or hide edit this page link
+gh_edit_link_text: "Edit this page on GitHub"
+gh_edit_repository: "https://github.com/alpgarcia/cpc-asm-notes" # the github URL for your repo
+gh_edit_branch: "main" # the branch that your docs is served from
+# gh_edit_source: docs # the source that your files originate from
+gh_edit_view_mode: "tree" # "tree" or "edit" if you want the user to jump into the editor immediately
