@@ -1,0 +1,36 @@
+p.todo,
+blockquote.todo,
+p.todo-title,
+blockquote.todo-title {
+  border-color: #e9fcfe;
+  border-left-color: #23d4e1;
+}
+
+p.todo::before,
+blockquote.todo::before,
+p.todo > .todo-title,
+blockquote.todo > .todo-title,
+p.todo-title > p:first-child,
+blockquote.todo-title > p:first-child {
+  color: #23d4e1;
+}
+
+@media (prefers-color-scheme: dark) {
+  p.todo,
+  blockquote.todo,
+  p.todo-title,
+  blockquote.todo-title {
+    border-color: #13444a;
+    border-left-color: #7ce9f0;
+    background-color: #0f2f33;
+  }
+
+  p.todo::before,
+  blockquote.todo::before,
+  p.todo > .todo-title,
+  blockquote.todo > .todo-title,
+  p.todo-title > p:first-child,
+  blockquote.todo-title > p:first-child {
+    color: #7ce9f0;
+  }
+}
