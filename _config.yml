@@ -5,7 +5,8 @@ theme: just-the-docs
 # Color scheme supports "light" (default) and "dark"
 color_scheme: light
 
-url: https://alpgarcia.github.io/cpc-asm-notes/
+url: https://alpgarcia.github.io
+baseurl: /cpc-asm-notes
 
 aux_links:
   GitHub Repository: https://github.com/alpgarcia/cpc-asm-notes

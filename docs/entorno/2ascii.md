@@ -9,7 +9,7 @@ nav_order: 3
 
 Para convertir archivos BASIC de UTF-8 a ASCII uso [cpcascii] una pequeña utilidad que he escrito en Python. La usaremos para convertir un pequeño programa escrito en BASIC que cargue y ejecute el programa principal escrito en ensamblador. 
 
-![cpcascii help message](/assets/img/cpcascii.png)
+![cpcascii help message]({{ '/assets/img/cpcascii.png' | relative_url }})
 
 Por supuesto, puedes usar otras herramientas para esta conversión si lo prefieres, o incluso escribir tu propio script para hacerlo.
 

@@ -20,7 +20,7 @@ nav_order: 3
 
 ## Cargador en BASIC
 
-Utilizaremos un programa escrito en BASIC para cargar el binario en memoria y ejecutarlo. Crea un archivo llamado [`src/loader.bas`](/assets/code/hola/loader.bas) con el siguiente contenido:
+Utilizaremos un programa escrito en BASIC para cargar el binario en memoria y ejecutarlo. Crea un archivo llamado [`src/loader.bas`]({{ '/assets/code/hola/loader.bas' | relative_url }}) con el siguiente contenido:
 
 ```bbcbasic
 10 MEMORY &3fff
@@ -128,7 +128,7 @@ tools/rvm.sh hola.cdt
 
 Tras ejecutar el comando, se abrirá el emulador con la cinta en el reproductor, comenzará la carga del programa en modo `warp` y, una vez cargado, se ejecutará automáticamente el programa BASIC que a su vez cargará el binario y lo ejecutará, mostrándote el mensaje "HOLA MUNDO CPC!" en pantalla.
 
-![Captura de pantalla del emulador con el mensaje "HOLA MUNDO CPC!" en pantalla](/assets/img/hola.png)
+![Captura de pantalla del emulador con el mensaje "HOLA MUNDO CPC!" en pantalla]({{ '/assets/img/hola.png' | relative_url }})
 
 {: .note }
 A diferencia de cuando ejecutamos directamente el binario en RVM, en este caso vemos que se ha limpiado la pantalla y el borde ha cambiado de color. Ambas cosas las hace el cargador BASIC en la línea 20, antes de cargar y ejecutar el binario.

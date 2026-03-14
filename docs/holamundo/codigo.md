@@ -7,7 +7,7 @@ nav_order: 0
 
 # Escribir el código fuente
 
-Crea un archivo llamado [`src/hola.asm`](/assets/code/hola/hola.asm) con el siguiente contenido:
+Crea un archivo llamado [`src/hola.asm`]({{ '/assets/code/hola/hola.asm' | relative_url }}) con el siguiente contenido:
 
 ```z80
 ; Hola Mundo usando firmware Amstrad CPC

@@ -19,4 +19,4 @@ nav_order: 2
 
 3. Ejecuta el programa tecleando `CALL &4000` en el emulador. Si todo ha ido bien, deberías ver el mensaje "HOLA MUNDO CPC!" en la pantalla del emulador.
 
-![Captura de pantalla del emulador con el mensaje "HOLA MUNDO CPC!" en pantalla tras llamar a &4000](/assets/img/hola_call.png)
+![Captura de pantalla del emulador con el mensaje "HOLA MUNDO CPC!" en pantalla tras llamar a &4000]({{ '/assets/img/hola_call.png' | relative_url }})
