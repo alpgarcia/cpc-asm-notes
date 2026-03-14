@@ -14,7 +14,7 @@ En el caso de RVM, usaremos la versión 2, que a día de hoy es la que proporcio
 
 Por comodidad, se puede usar un script para lanzar directamente el emulador con la imagen de cinta cargada, pero también puedes cargarla manualmente desde la interfaz del emulador.
 
-El script `bash`que uso yo en Mac es el siguiente (ajusta las rutas según dónde tengas instalado RVM y tu proyecto):
+El script `bash`que uso yo en Mac, [`rvm.sh`], es el siguiente (ajusta las rutas según dónde tengas instalado RVM y tu proyecto):
 
 ```bash
 #!/bin/bash
@@ -37,4 +37,6 @@ Las opciones son bastante autoexplicativas, pero por si acaso:
 - `-w` indica que se inicie el emulador en modo warp, es decir, a máxima velocidad para acelerar la carga del programa.
 
 {: .important }
-En adelante, asumiremos que el script se llama `rvm.sh` y se encuentra en el directorio `tools`.
+En adelante, asumiremos que el script se llama [`rvm.sh`] y se encuentra en el directorio `tools`.
+
+[`rvm.sh`]:{{ '/assets/code/entorno/rvm.sh' | relative_url }}
